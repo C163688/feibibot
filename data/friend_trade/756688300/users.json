@@ -1,0 +1,56 @@
+{
+  "3570758739": {
+    "coin": 391,
+    "price": 110,
+    "owner": 2427965176,
+    "owned": [
+      2427965176,
+      3355766390
+    ],
+    "sign_date": "2025-10-10",
+    "dispatch": {},
+    "trade_count": 1,
+    "dispatch_today": {
+      "date": "2025-10-25",
+      "slaves": [
+        2427965176,
+        3355766390
+      ]
+    },
+    "last_trade_date": "2025-10-21"
+  },
+  "2427965176": {
+    "coin": 382,
+    "price": 130,
+    "owner": 3570758739,
+    "owned": [
+      3570758739
+    ],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 3,
+    "last_trade_date": "2025-10-25",
+    "dispatch_today": {
+      "date": "2025-10-25",
+      "slaves": [
+        3570758739
+      ]
+    }
+  },
+  "3355766390": {
+    "coin": 488,
+    "price": 130,
+    "owner": 3570758739,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 3,
+    "last_trade_date": "2025-10-25",
+    "dispatch_today": {
+      "date": "2025-10-21",
+      "slaves": [
+        2427965176
+      ]
+    }
+  }
+}

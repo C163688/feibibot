@@ -1,0 +1,104 @@
+{
+  "3570758739": {
+    "coin": 999,
+    "price": 130,
+    "owner": null,
+    "owned": [
+      546451931,
+      2816704211
+    ],
+    "sign_date": "2025-10-09",
+    "dispatch": {},
+    "trade_count": 3,
+    "last_trade_date": "2025-11-23",
+    "dispatch_today": {
+      "date": "2025-11-22",
+      "slaves": [
+        1251647843,
+        1954431141,
+        1361646573,
+        546451931,
+        2243595637,
+        2816704211
+      ]
+    }
+  },
+  "2243595637": {
+    "coin": 500,
+    "price": 140,
+    "owner": 1251647843,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 4,
+    "last_trade_date": "2025-11-22"
+  },
+  "1251647843": {
+    "coin": 118,
+    "price": 110,
+    "owner": null,
+    "owned": [
+      2243595637,
+      1361646573,
+      1954431141
+    ],
+    "sign_date": "2025-11-24",
+    "dispatch": {},
+    "trade_count": 1,
+    "last_trade_date": "2025-09-24",
+    "dispatch_today": {
+      "date": "2025-11-24",
+      "slaves": [
+        1361646573,
+        2243595637,
+        1954431141
+      ]
+    }
+  },
+  "1954431141": {
+    "coin": 523,
+    "price": 130,
+    "owner": 1251647843,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 3,
+    "last_trade_date": "2025-11-23",
+    "dispatch_today": {
+      "date": "2025-10-05",
+      "slaves": [
+        2243595637
+      ]
+    }
+  },
+  "1361646573": {
+    "coin": 500,
+    "price": 120,
+    "owner": 1251647843,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 2,
+    "last_trade_date": "2025-11-22"
+  },
+  "546451931": {
+    "coin": 500,
+    "price": 110,
+    "owner": 3570758739,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1,
+    "last_trade_date": "2025-10-05"
+  },
+  "2816704211": {
+    "coin": 500,
+    "price": 110,
+    "owner": 3570758739,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1,
+    "last_trade_date": "2025-11-22"
+  }
+}

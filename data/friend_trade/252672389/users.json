@@ -1,0 +1,62 @@
+{
+  "2796539874": {
+    "coin": 213,
+    "price": 100,
+    "owner": null,
+    "owned": [
+      1209885426,
+      1209885426,
+      2167998125
+    ],
+    "sign_date": "2025-06-24",
+    "dispatch": {
+      "1209885426": "2025-06-24"
+    },
+    "trade_count": 0
+  },
+  "499137479": {
+    "coin": 500,
+    "price": 100,
+    "owner": null,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 0
+  },
+  "471017457": {
+    "coin": 546,
+    "price": 100,
+    "owner": null,
+    "owned": [],
+    "sign_date": "2025-06-24",
+    "dispatch": {},
+    "trade_count": 0
+  },
+  "67818205": {
+    "coin": 524,
+    "price": 100,
+    "owner": null,
+    "owned": [],
+    "sign_date": "2025-06-24",
+    "dispatch": {},
+    "trade_count": 0
+  },
+  "1209885426": {
+    "coin": 500,
+    "price": 102,
+    "owner": 2796539874,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 2
+  },
+  "2167998125": {
+    "coin": 500,
+    "price": 101,
+    "owner": 2796539874,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1
+  }
+}

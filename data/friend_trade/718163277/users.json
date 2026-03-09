@@ -1,0 +1,25 @@
+{
+  "1359629417": {
+    "coin": 411,
+    "price": 100,
+    "owner": null,
+    "owned": [
+      1678562468
+    ],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 0,
+    "dispatch_log": {
+      "2025-06-27": 1
+    }
+  },
+  "1678562468": {
+    "coin": 500,
+    "price": 101,
+    "owner": 1359629417,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1
+  }
+}

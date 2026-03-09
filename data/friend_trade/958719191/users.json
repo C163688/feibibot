@@ -1,0 +1,179 @@
+{
+  "3293672447": {
+    "coin": 237,
+    "price": 106,
+    "owner": 2796539874,
+    "owned": [
+      1690715813,
+      1316232645
+    ],
+    "sign_date": "2025-06-24",
+    "dispatch": {
+      "2095621944": "2025-06-24"
+    },
+    "trade_count": 6,
+    "dispatch_log": {
+      "2025-06-24": 3
+    },
+    "dispatch_today": {
+      "date": "2025-07-04",
+      "slaves": [
+        2095621944,
+        1316232645,
+        1690715813
+      ]
+    }
+  },
+  "2095621944": {
+    "coin": 500,
+    "price": 111,
+    "owner": 2210621612,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 2,
+    "last_trade_date": "2025-07-04"
+  },
+  "1316232645": {
+    "coin": 599,
+    "price": 112,
+    "owner": 3293672447,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {
+      "3293672447": "2025-06-24"
+    },
+    "trade_count": 3,
+    "dispatch_log": {
+      "2025-06-24": 3
+    },
+    "last_trade_date": "2025-07-02"
+  },
+  "1690715813": {
+    "coin": 493,
+    "price": 102,
+    "owner": 3293672447,
+    "owned": [
+      2210621612
+    ],
+    "sign_date": "2025-06-24",
+    "dispatch": {
+      "3293672447": "2025-06-24"
+    },
+    "trade_count": 2,
+    "dispatch_log": {
+      "2025-06-24": 3
+    }
+  },
+  "707634995": {
+    "coin": 631,
+    "price": 100,
+    "owner": null,
+    "owned": [
+      1573471781
+    ],
+    "sign_date": "2025-06-24",
+    "dispatch": {},
+    "trade_count": 0,
+    "dispatch_log": {
+      "2025-06-24": 3
+    },
+    "dispatch_today": {
+      "date": "2025-07-04",
+      "slaves": [
+        1573471781
+      ]
+    }
+  },
+  "2607732118": {
+    "coin": 531,
+    "price": 101,
+    "owner": 2796539874,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1,
+    "dispatch_log": {
+      "2025-06-24": 3
+    }
+  },
+  "2796539874": {
+    "coin": 305,
+    "price": 101,
+    "owner": 970184822,
+    "owned": [
+      3293672447,
+      2607732118
+    ],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1,
+    "dispatch_log": {
+      "2025-06-24": 1
+    }
+  },
+  "1573471781": {
+    "coin": 500,
+    "price": 101,
+    "owner": 707634995,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1
+  },
+  "970184822": {
+    "coin": 487,
+    "price": 100,
+    "owner": null,
+    "owned": [
+      2796539874,
+      1784574496,
+      1063431480
+    ],
+    "sign_date": "2025-06-24",
+    "dispatch": {},
+    "trade_count": 0,
+    "dispatch_log": {
+      "2025-06-24": 3
+    },
+    "dispatch_today": {
+      "date": "2025-07-04",
+      "slaves": [
+        2796539874,
+        1784574496,
+        1063431480
+      ]
+    }
+  },
+  "2210621612": {
+    "coin": 379,
+    "price": 102,
+    "owner": 1690715813,
+    "owned": [
+      2095621944
+    ],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 2
+  },
+  "1784574496": {
+    "coin": 500,
+    "price": 110,
+    "owner": 970184822,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1,
+    "last_trade_date": "2025-07-02"
+  },
+  "1063431480": {
+    "coin": 500,
+    "price": 110,
+    "owner": 970184822,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1,
+    "last_trade_date": "2025-07-04"
+  }
+}

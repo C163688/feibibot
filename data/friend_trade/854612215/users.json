@@ -1,0 +1,35 @@
+{
+  "332060325": {
+    "coin": 353,
+    "price": 100,
+    "owner": null,
+    "owned": [
+      448155086,
+      446993934
+    ],
+    "sign_date": "2025-06-24",
+    "dispatch": {},
+    "trade_count": 0,
+    "dispatch_log": {
+      "2025-06-24": 3
+    }
+  },
+  "448155086": {
+    "coin": 500,
+    "price": 101,
+    "owner": 332060325,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1
+  },
+  "446993934": {
+    "coin": 500,
+    "price": 101,
+    "owner": 332060325,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "3570758739": {
+    "coin": 442,
+    "price": 100,
+    "owner": null,
+    "owned": [
+      1817286807
+    ],
+    "sign_date": "2025-10-19",
+    "dispatch": {},
+    "trade_count": 0,
+    "dispatch_today": {
+      "date": "2025-10-19",
+      "slaves": [
+        1817286807
+      ]
+    }
+  },
+  "1817286807": {
+    "coin": 500,
+    "price": 110,
+    "owner": 3570758739,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1,
+    "last_trade_date": "2025-10-19"
+  }
+}

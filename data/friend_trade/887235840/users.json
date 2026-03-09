@@ -1,0 +1,51 @@
+{
+  "2935320272": {
+    "coin": 63,
+    "price": 103,
+    "owner": 3108932261,
+    "owned": [
+      2581622011,
+      3108932261,
+      3204449487
+    ],
+    "sign_date": "2025-06-25",
+    "dispatch": {},
+    "trade_count": 3,
+    "dispatch_log": {
+      "2025-06-25": 3
+    }
+  },
+  "2581622011": {
+    "coin": 500,
+    "price": 101,
+    "owner": 2935320272,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1
+  },
+  "3108932261": {
+    "coin": 605,
+    "price": 101,
+    "owner": 2935320272,
+    "owned": [
+      2935320272
+    ],
+    "sign_date": "2025-06-25",
+    "dispatch": {},
+    "trade_count": 1,
+    "dispatch_log": {
+      "2025-06-25": 3,
+      "2025-06-26": 3
+    }
+  },
+  "3204449487": {
+    "coin": 500,
+    "price": 101,
+    "owner": 2935320272,
+    "owned": [],
+    "sign_date": "",
+    "dispatch": {},
+    "trade_count": 1
+  }
+}

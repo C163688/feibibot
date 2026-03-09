@@ -1,0 +1,25 @@
+{
+    "global_settings": {
+        "max_messages": 1000,
+        "analysis_days": 1,
+        "daily_cutoff_hour": 5,
+        "min_messages_threshold": 50,
+        "topic_analysis_enabled": true,
+        "user_title_analysis_enabled": true,
+        "max_topics": 5,
+        "max_user_titles": 8,
+        "max_golden_quotes": 5,
+        "max_query_rounds": 35,
+        "llm_timeout": 120,
+        "llm_retries": 2,
+        "llm_backoff": 3,
+        "custom_api_key": "YOUR_API_KEY",
+        "custom_api_base_url": "YOUR_API_BASE",
+        "custom_model_name": "YOUR_MODEL_NAME",
+        "bot_qq_id": "",
+        "filter_bots": true,
+        "image_output_dir": "img_reports",
+        "pdf_output_dir": "pdf_reports"
+    },
+    "group_settings": {}
+}
